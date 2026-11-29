@@ -1,0 +1,6 @@
+schema = 1
+id = "omp-wsl"
+name = "OMP WSL pane context"
+version = "0.1.0"
+description = "Forward Tern pane context and its Windows installation location to WSL."
+host = "host.luau"

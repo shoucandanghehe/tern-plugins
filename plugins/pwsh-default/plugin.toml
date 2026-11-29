@@ -1,0 +1,6 @@
+schema = 1
+id = "pwsh-default"
+name = "PowerShell 7 default"
+version = "0.1.0"
+description = "Use PowerShell 7 for bare powershell.exe launches in Tern."
+host = "host.luau"
